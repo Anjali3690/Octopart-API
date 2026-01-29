@@ -1,0 +1,166 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* BODY */
+body {
+  background-color: #f0f0f0;
+  color: #1a1a1a;
+  font-size: 14px;
+  line-height: 20px;
+}
+
+/* TOP SEARCH BAR */
+.top-search-bar {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 5px 10px;
+  background-color: #06407b;
+}
+
+.logo img {
+  height: 50px;
+}
+
+.top-search-bar input {
+  flex: auto;
+  padding: 10px 14px;
+  border-radius: 2px;
+  border: none;
+  outline: none;
+}
+
+/* HEADER */
+.header {
+  background-color: #ffffff;
+  padding: 60px 20px;
+}
+
+.content-wrapper {
+  max-width: 1200px;
+  margin: auto;
+  display: flex;
+  align-items: center;
+  gap: 50px;
+}
+
+.text-content {
+  flex: 1;
+}
+
+.text-content h1 {
+  font-size: 48px;
+  line-height: 56px;
+  margin-bottom: 20px;
+}
+
+.text-content p {
+  font-size: 15px;
+  margin-bottom: 25px;
+}
+
+.btn.primary {
+  display: inline-block;
+  padding: 12px 24px;
+  background-color: #11508e;
+  color: #ffffff;
+  text-decoration: none;
+  border-radius: 6px;
+  font-weight: bold;
+}
+
+.btn.primary:hover {
+  background-color: #12569a;
+}
+
+.image-content {
+  flex: 1;
+  text-align: right;
+}
+
+.image-content img {
+  width: 100%;
+  max-width: 350px;
+}
+
+/* MAIN CONTAINER */
+.container {
+  max-width: 1200px;
+  margin: auto;
+  padding: 50px 20px;
+}
+
+/* CARD */
+.card {
+  background-color: #ffffff;
+  padding: 40px;
+  border-radius: 10px;
+}
+
+.card h2 {
+  text-align: center;
+  font-size: 24px;
+  margin-bottom: 40px;
+}
+
+/* STEPS */
+.steps {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 30px;
+}
+
+.steps li {
+  background-color: #f9fafb;
+  padding: 25px;
+  border-radius: 10px;
+}
+
+.steps h3 {
+  font-size: 10px;
+  margin-bottom: 10px;
+}
+
+.steps p {
+  font-size: 16px;
+}
+
+.steps img {
+  width: 70px;
+  display: flex;
+  margin-bottom: 25px;
+}
+
+/* LINK */
+.text-link {
+  color: #2576c7;
+  text-decoration: underline;
+  font-weight: bold;
+}
+
+/* FOOTER */
+.footer {
+  background-color: #0a4179;
+  color: #ffffff;
+  text-align: center;
+  padding: 15px;
+  margin-top: 50px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .content-wrapper {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .image-content {
+    text-align: center;
+  }
+}
